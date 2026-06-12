@@ -57,6 +57,3 @@ To run this Python Pathfinder with Dijkstra's Algorithm, follow these steps:
    <img src="./images/25.png" width=400 height=400>
    <img src="./images/100.png" width=400 height=400>
 </p>
-
-# License
-This program is licensed under the MIT License. See the LICENSE file for more information.
